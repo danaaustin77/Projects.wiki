@@ -18,7 +18,7 @@ Here is the list of projects I have worked on over the years.
 * **DCI/NCIC Terminals:** For accessing sensitive criminal justice information from state and federal FBI databases.
 * **State & Court System Portals:** For inter-agency communication and records management.
 * **University Information Systems:** For locating student, faculty, and staff information, unique to the campus environment.
-&nbsp; By creating this program, I successfully standardized dispatcher onboarding, reduced training time, minimized procedural errors, and established a critical, lasting resource that improved the department's overall operational consistency and compliance.
+&nbsp; <br>By creating this program, I successfully standardized dispatcher onboarding, reduced training time, minimized procedural errors, and established a critical, lasting resource that improved the department's overall operational consistency and compliance.
 
 **Key Contributions & Skills:**
 * Training Program Design & Implementation
