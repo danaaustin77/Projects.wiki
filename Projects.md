@@ -114,5 +114,57 @@ Here is the list of projects I have worked on over the years.
 * Capture the Flag (CTF) Environment Setup
 * Knowledge Management Database Design
 
-## **Personal Project** ##
-* Jarvis
+### **Project: Private AI Assistant (J.A.R.V.I.S. Build)**
+
+This project outlines the phased development of a private, locally-hosted AI assistant inspired by J.A.R.V.I.S. from Iron Man. The goal is to create a powerful, personalized AI that respects privacy by running entirely on local hardware.
+
+---
+
+### **Phase 1: The Central Nervous System (Smart Hub)**
+
+**Objective:** Establish a robust, centralized, and locally-controlled home automation hub. This hub will serve as the AI's hands, allowing it to interact with the physical environment.
+
+* **Technology Stack:**
+    * `Home Assistant`
+    * `Docker` (optional, for containerized deployment)
+    * `Raspberry Pi 5` / `Intel NUC` / `Proxmox VM` (for hosting)
+
+* **Key Actions:**
+    1.  **Deploy `Home Assistant`:** Install and configure `Home Assistant` on dedicated, always-on hardware.
+    2.  **Device Integration:** Integrate all existing smart devices (lights, thermostats, sensors, media players) into the `Home Assistant` ecosystem.
+    3.  **Master Automations:** Create foundational rule-based automations (e.g., "if motion is detected after sunset, turn on hallway lights").
+    4.  **Secure Remote Access:** Configure secure remote access for control outside the home network, preferably using `Cloudflare Tunnel` or `Nabu Casa`.
+
+---
+
+### **Phase 2: The Voice and Local Brain (LLM Integration)**
+
+**Objective:** Decouple from cloud-based voice assistants and process all commands and conversations locally using a self-hosted Large Language Model (LLM).
+
+* **Technology Stack:**
+    * `Ollama` (for serving local LLMs)
+    * `Home Assistant Assist` (native voice pipeline)
+    * Models: `Meta Llama 3`, `Mistral Nemo`, etc.
+
+* **Key Actions:**
+    1.  **Set Up `Ollama` Server:** Deploy `Ollama` on a machine with sufficient CPU/GPU power and RAM.
+    2.  **Integrate LLM with Home Assistant:** Connect `Ollama` as a conversation agent within `Home Assistant Assist`.
+    3.  **Localize Voice Pipeline:** Configure local Speech-to-Text (STT) and Text-to-Speech (TTS) engines within `Home Assistant` to ensure the entire voice interaction loop is 100% offline.
+    4.  **Refine Prompts:** Customize the LLM prompts within `Home Assistant` to improve the model's accuracy in understanding device names, locations, and user intent.
+
+---
+
+### **Phase 3: Proactive Agency and Advanced Skills**
+
+**Objective:** Evolve the assistant from a reactive command-taker to a proactive agent capable of multi-step reasoning, problem-solving, and managing complex tasks.
+
+* **Technology Stack:**
+    * `Python`
+    * AI Agent Frameworks: `CrewAI` or `LangGraph`
+    * `Node-RED` (for complex visual automations)
+
+* **Key Actions:**
+    1.  **Develop Custom Tools:** Write Python scripts that act as "tools" for the AI agent, allowing it to interact with external APIs (e.g., check calendars, fetch news, read emails).
+    2.  **Build AI Agents:** Use `CrewAI` or a similar framework to define agents with specific roles and goals (e.g., a "Scheduler Agent," a "Home Status Agent").
+    3.  **Connect Agents to Home Assistant:** Expose `Home Assistant` services and entities as tools that the AI agents can use. This allows the AI to not just read data but also to execute actions (e.g., arm security, adjust thermostat).
+    4.  **Create Complex Workflows:** Design and implement proactive tasks, such as generating a "morning briefing" or suggesting energy-saving actions based on occupancy patterns and electricity prices.
