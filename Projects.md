@@ -114,6 +114,34 @@ Here is the list of projects I have worked on over the years.
 * Capture the Flag (CTF) Environment Setup
 * Knowledge Management Database Design
 
+## **IX Project: Establishment of a Turnkey Digital Forensics Laboratory and Training Program**
+
+I led the end-to-end development of a digital forensics program, which included establishing a fully functional, secure lab and creating a new course aligned with the EC-Council's Digital Forensics Essentials curriculum. My responsibilities covered everything from initial space planning and equipment procurement to software evaluation and vendor management.
+
+---
+
+### Lab Establishment
+
+I managed the entire lifecycle of creating a secure digital forensics lab from the ground up. This process included:
+* **Site Selection:** Identifying and preparing a suitable physical space for secure operations.
+* **Procurement:** Managing the budget and purchasing of all necessary hardware, including forensic workstations, write-blockers, and networking gear.
+* **Software Evaluation:** Researching, selecting, and implementing industry-standard forensic software suites (e.g., EnCase, FTK, Autopsy) to ensure the lab was equipped for real-world scenarios.
+
+### Curriculum Development
+
+To complement the lab, I developed a complete course based on the **[EC-Council Digital Forensics Essentials](https://www.eccouncil.org/train-certify/digital-forensics-essentials-dfe/)** framework.
+* I authored a full set of **lecture slides** covering all core topics.
+* I designed practical, **hands-on labs and projects** that utilized the new lab environment to reinforce theoretical concepts.
+* To enrich the learning experience, I researched and integrated relevant case studies and instructional videos into the curriculum.
+
+### Key Contributions & Skills
+* **Project Management:** Led a complex project from concept to completion.
+* **Lab Design & Implementation:** Planning, procurement, and setup of a secure lab environment.
+* **Vendor Management:** Sourcing and managing suppliers for hardware and software.
+* **Technical Evaluation:** Assessing and selecting digital forensics tools and security devices.
+* **Curriculum Development:** Creating course structure, materials, and assessments.
+* **Instructional Design:** Translating technical concepts into accessible educational content for students.
+
 ### **Project: Private AI Assistant (J.A.R.V.I.S. Build)**
 
 This project outlines the phased development of a private, locally-hosted AI assistant inspired by J.A.R.V.I.S. from Iron Man. The goal is to create a powerful, personalized AI that respects privacy by running entirely on local hardware.
