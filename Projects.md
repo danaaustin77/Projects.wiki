@@ -58,7 +58,29 @@ Here is the list of projects I have worked on over the years.
 * Data Integrity Validation
 * User Account & Permissions Management
 
-## **V. Project: Critical Firewall Infrastructure Overhaul & Network Troubleshooting**
+## V. Project: Open Source Intelligence (OSINT) for Criminal Investigations
+
+In support of active criminal investigations for the police department, I executed a systematic **Open Source Intelligence (OSINT)** gathering and analysis process. The primary objective was to develop **actionable intelligence** on persons of interest by leveraging publicly available information. My process involved utilizing a structured OSINT framework to collate data from diverse sources, including social media profiles, public records databases, business filings, and online forums. By employing specialized search techniques and non-attributed accounts, I was able to build comprehensive digital profiles while maintaining operational security.
+
+This work directly contributed to positive case outcomes by transforming disparate public data into cohesive intelligence. Through methodical analysis of photo metadata, social networks, and other digital footprints, my efforts helped:
+* Positively identify suspects by linking them directly to stolen property via their social media posts.
+* Uncover evidence of crimes like extortion from publicly shared communications.
+* Cross-reference online aliases and nicknames with real-world identities, leading to successful suspect identification by victims.
+* Establish previously unknown associations between persons of interest and criminal activities.
+
+---
+
+### Key Contributions & Skills
+
+* Open Source Intelligence (OSINT) Gathering & Analysis
+* Digital Footprinting & Subject Profiling
+* Social Network Analysis & Link Mapping
+* Image Geolocation & Metadata (EXIF) Analysis
+* Username Enumeration & Cross-Platform Correlation
+* Use of Public Records for Investigative Support
+* Intelligence Reporting & Case Support
+* Adherence to Investigative Frameworks & Methodologies
+## **VI. Project: Critical Firewall Infrastructure Overhaul & Network Troubleshooting**
 
 &emsp; After identifying that systemic data loss to the VMS was being caused by an overloaded firewall unable to handle the required data throughput, I became a key participant in a critical infrastructure project. The goal was a complete overhaul of the firewall system, migrating the department to a modern, high-throughput solution to ensure network stability and eliminate data loss.
 
@@ -72,7 +94,7 @@ Here is the list of projects I have worked on over the years.
 * Firewall Rule & Policy Configuration and Validation
 * Vendor and Internal Stakeholder Management
 
-## **VI. Project: Graduate TA & Program Development at the Center of Excellence in Cybersecurity (CREO)**
+## **VII. Project: Graduate TA & Program Development at the Center of Excellence in Cybersecurity (CREO)**
 
 &emsp; As a Graduate Teaching Assistant for the Center of Excellence in Cybersecurity, Research, Education, and Outreach (CREO), I took on a multifaceted role supporting the center's mission to advance cybersecurity through innovation and community engagement.  A primary, ongoing project is the complete revitalization of the center's main website (creo.ncat.edu).  This involves architecting a new site structure and creating dedicated pages for each of the center's 15 research labs to showcase their work.
 
@@ -86,7 +108,7 @@ Here is the list of projects I have worked on over the years.
 * Student Mentorship & Professional Development
 * Project Management in an Academic Research Environment
 
-## **VII. Project: Curriculum Development & Instruction for IT Certification Tracks**
+## **VIII. Project: Curriculum Development & Instruction for IT Certification Tracks**
 
 &emsp; I spearheaded the development and instruction of a new certification-track course, beginning with CompTIA Network+.  This project involved the complete end-to-end creation of the curriculum, where I sourced and developed all required instructional materials, including detailed documentation, hands-on lab exercises, and comprehensive PowerPoint lectures.
 
@@ -100,7 +122,7 @@ Here is the list of projects I have worked on over the years.
 * Hands-on Lab Development & Facilitation
 * Course & Program Management
 
-## **VIII. Project: Design & Implementation of an Offensive Security Lab (Red Room)**
+## **IX. Project: Design & Implementation of an Offensive Security Lab (Red Room)**
 
 &emsp;I spearheaded the creation of the "Red Room," a dedicated laboratory designed for advanced offensive security research and training. The lab serves as a hub for students to delve into ethical hacking methodologies, conduct vulnerability analysis, and hone their skills by participating in Capture the Flag (CTF) competitions.  My role was to transform an underutilized space into a secure, isolated, and highly functional environment capable of supporting cutting-edge cybersecurity research.
 
@@ -114,7 +136,7 @@ Here is the list of projects I have worked on over the years.
 * Capture the Flag (CTF) Environment Setup
 * Knowledge Management Database Design
 
-## **IX Project: Establishment of a Turnkey Digital Forensics Laboratory and Training Program**
+## **X Project: Establishment of a Turnkey Digital Forensics Laboratory and Training Program**
 
 I led the end-to-end development of a digital forensics program, which included establishing a fully functional, secure lab and creating a new course aligned with the EC-Council's Digital Forensics Essentials curriculum. My responsibilities covered everything from initial space planning and equipment procurement to software evaluation and vendor management.
 
@@ -142,6 +164,41 @@ To complement the lab, I developed a complete course based on the **[EC-Council 
 * **Curriculum Development:** Creating course structure, materials, and assessments.
 * **Instructional Design:** Translating technical concepts into accessible educational content for students.
 
+## XI. Project: Full-Stack Network & Cybersecurity Lab Deployment
+
+As a member of an eight-student team during an intensive six-week summer project, I co-designed and deployed a sophisticated, multi-layered network and server infrastructure from the ground up. This initiative transformed theoretical CompTIA Network+ concepts into a permanent, hands-on cybersecurity training lab. My responsibilities spanned the full stack, from the physical layer—racking enterprise-grade Cisco/Dell hardware and terminating custom Cat6 cabling—to the logical network design. I was involved in architecting a three-tier IP segmentation strategy to isolate a Red Team sandbox from a general student work area, enforcing these boundaries with router Access Control Lists (ACLs).
+
+At the server level, our team deployed and configured **Proxmox** and **Unraid** hypervisors to host a complex virtual environment. We provisioned a suite of virtual machines (including Kali Linux, Ubuntu Server, and Windows Server) and configured critical network services. Key deployments included **FreeIPA** for centralized identity management and a **Splunk** and **Wazuh** cluster to function as an enterprise-grade SIEM/SOAR platform. This project provided invaluable experience in systematic troubleshooting and applying security policy in a real-world setting.
+
+---
+
+### Key Contributions & Skills
+
+* **Networking:**
+    * IP Subnetting & Segmentation
+    * Access Control Lists (ACLs)
+    * Cisco & Extreme Switch/Router Configuration
+    * Physical Cabling (Cat6, TIA/EIA-568)
+* **Systems & Virtualization:**
+    * Proxmox & Unraid Hypervisor Deployment
+    * Virtual Machine (VM) Provisioning
+    * Virtual Networking (vSwitch, VLAN)
+    * Dell Server Hardware Management
+* **Security Tools & Services:**
+    * Splunk (SIEM) & Wazuh (SOAR) Deployment
+    * FreeIPA (Identity Management)
+    * Kali Linux Offensive Security Suite
+* **Operating Systems & Services:**
+    * Windows Server, Ubuntu Server, Linux Mint/Desktop
+    * Apache Web Server
+* **Professional Skills:**
+    * Systematic Troubleshooting
+    * Team Collaboration
+    * Project-Based Learning
+
+---
+
+*A full, detailed report on this project build-out is available [here](link-to-your-report.pdf).*
 ### **Project: Private AI Assistant (J.A.R.V.I.S. Build)**
 
 This project outlines the phased development of a private, locally-hosted AI assistant inspired by J.A.R.V.I.S. from Iron Man. The goal is to create a powerful, personalized AI that respects privacy by running entirely on local hardware.
