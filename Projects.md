@@ -198,7 +198,7 @@ At the server level, our team deployed and configured **Proxmox** and **Unraid**
 
 ---
 
-*A full, detailed report on this project build-out is available [here](link-to-your-report.pdf).*
+*A full, detailed report on this project build-out is available [here](https://github.com/danaaustn77/Projects/wiki/Summer-2025-network---labs-and-training).*
 ### **Project: Private AI Assistant (J.A.R.V.I.S. Build)**
 
 This project outlines the phased development of a private, locally-hosted AI assistant inspired by J.A.R.V.I.S. from Iron Man. The goal is to create a powerful, personalized AI that respects privacy by running entirely on local hardware.
