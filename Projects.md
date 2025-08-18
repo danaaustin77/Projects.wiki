@@ -68,9 +68,7 @@ This work directly contributed to positive case outcomes by transforming dispara
 * Cross-reference online aliases and nicknames with real-world identities, leading to successful suspect identification by victims.
 * Establish previously unknown associations between persons of interest and criminal activities.
 
----
-
-### Key Contributions & Skills
+**Key Contributions & Skills**
 
 * Open Source Intelligence (OSINT) Gathering & Analysis
 * Digital Footprinting & Subject Profiling
