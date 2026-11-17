@@ -12,7 +12,9 @@ Here is the list of projects I have worked on over the years.
 - [IX. Offensive Security Lab (Red Room)](#ix-project-design--implementation-of-an-offensive-security-lab-red-room)
 - [X. Turnkey Digital Forensics Laboratory and Training Program](#x-project-establishment-of-a-turnkey-digital-forensics-laboratory-and-training-program)
 - [XI. Full-Stack Network & Cybersecurity Lab Deployment](#xi-project-full-stack-network--cybersecurity-lab-deployment)
-- [Private AI Assistant (J.A.R.V.I.S. Build)](#project-private-ai-assistant-jarvis-build)
+
+**Personal Projects**
+- [Private AI Assistant (J.A.R.V.I.S. Build)](#private-ai-assistant-jarvis-build)
 
 See also: [[Summer 2025 network labs and training|Summer-2025-network---labs-and-training]] · [[Writing]]
 
@@ -215,7 +217,11 @@ At the server level, our team deployed and configured **Proxmox** and **Unraid**
 ---
 
 *A full, detailed report on this project build-out is available [here](https://github.com/danaaustn77/Projects/wiki/Summer-2025-network---labs-and-training).*
-### **Project: Private AI Assistant (J.A.R.V.I.S. Build)**
+---
+
+# Personal Projects
+
+## **Private AI Assistant (J.A.R.V.I.S. Build)**
 
 This project outlines the phased development of a private, locally-hosted AI assistant inspired by J.A.R.V.I.S. from Iron Man. The goal is to create a powerful, personalized AI that respects privacy by running entirely on local hardware.
 
