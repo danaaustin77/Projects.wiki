@@ -1,5 +1,23 @@
 Here is the list of projects I have worked on over the years.
 
+**Contents**
+- [I. Mars Science Laboratory (Curiosity Rover): Ground & Flight System Integration](#i-project-mars-science-laboratory-curiosity-rover---ground--flight-system-integration)
+- [II. Standardized Training Program for Public Safety Dispatchers](#ii-project-development-of-a-standardized-training-program-for-public-safety-dispatchers)
+- [III. Electronics Technician & Systems Documentation Initiative](#iii-project-electronics-technician--systems-documentation-initiative)
+- [IV. Video Management System (VMS) Administration & Optimization](#iv-project-video-management-system-vms-administration--optimization)
+- [V. Open Source Intelligence (OSINT) for Criminal Investigations](#v-project-open-source-intelligence-osint-for-criminal-investigations)
+- [VI. Firewall Infrastructure Overhaul & Network Troubleshooting](#vi-project-critical-firewall-infrastructure-overhaul--network-troubleshooting)
+- [VII. Graduate TA & Program Development at CREO](#vii-project-graduate-ta--program-development-at-the-center-of-excellence-in-cybersecurity-creo)
+- [VIII. Curriculum Development & Instruction for IT Certification Tracks](#viii-project-curriculum-development--instruction-for-it-certification-tracks)
+- [IX. Offensive Security Lab (Red Room)](#ix-project-design--implementation-of-an-offensive-security-lab-red-room)
+- [X. Turnkey Digital Forensics Laboratory and Training Program](#x-project-establishment-of-a-turnkey-digital-forensics-laboratory-and-training-program)
+- [XI. Full-Stack Network & Cybersecurity Lab Deployment](#xi-project-full-stack-network--cybersecurity-lab-deployment)
+- [Private AI Assistant (J.A.R.V.I.S. Build)](#project-private-ai-assistant-jarvis-build)
+
+See also: [[Summer 2025 network labs and training|Summer-2025-network---labs-and-training]] · [[Writing]]
+
+---
+
 ## **I. Project: Mars Science Laboratory (Curiosity Rover) - Ground & Flight System Integration**
 
 &emsp; During my tenure as a Systems Test Engineer at NASA's Jet Propulsion Laboratory (JPL), I was a member of the team responsible for the Systems Test engineering of the Mars Science Laboratory mission (Curiosity Rover). My primary responsibility was the integration and testing of the rover's flight systems with the ground support and data processing infrastructure. I was actively involved in programming and scripting to create automated test sequences and tools. These tools simulated flight conditions and validated the critical communication pathways, ensuring that commands sent from the ground were correctly received and executed by the rover, and that scientific and engineering telemetry were successfully downlinked and processed. Our end-to-end testing was fundamental to verifying system compatibility and mitigating risks prior to launch.
