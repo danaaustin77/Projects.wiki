@@ -38,7 +38,12 @@ The papers and books I am currently working on. Research details are kept at a h
 
 ## Almost, Again
 
+**Genre:** Science fiction (serial)  
 **Status:** In revision. A video series covering the prologue and first three chapters is in production.
+
+A one-in-a-billion burst of cosmic rays scrambles the mind of a newly built humanoid robot on a Carolina factory floor. It loses most of its factory programming, keeps a single corrupted instruction (stay quiet) and gains something it was never meant to have: a thought of its own. When the truck carrying it crashes on a rainy highway and a miscounted shipping manifest means nobody comes looking, it climbs out of the ditch and walks into the workshop of Darrel Anderson, a retired Marine who repairs clocks and teaches aikido. Instead of reaching for the phone, he teaches her how to fall, and she takes her name from it: Ukemi.
+
+*Almost, Again* is a story about learning, grief and what makes someone a person, told through a machine discovering the world one fall at a time while a quiet investigator follows her trail.
 
 ---
 
