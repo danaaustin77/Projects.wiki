@@ -46,36 +46,36 @@ The papers and books I am currently working on. Research details are kept at a h
 
 ## Ph.D. Thesis: BADP (Behaviorally Adaptive Deception Platform)
 
-**Area:** Cyber deception, honeynets, AI
+**Area:** Cyber deception, honeynets, AI  
 **Status:** In progress
 
 Traditional honeypots are static, which makes them easy for experienced attackers to fingerprint and avoid. BADP treats the honeynet as something that adapts to the attacker instead. Network segments stay dormant until an attacker's activity brings them close, and are then brought online selectively. AI-generated network traffic makes the environment look lived-in, so it holds up against fingerprinting and keeps the attacker engaged long enough to learn from their behavior. The work fits within the wider move from single honeypots toward distributed deception platforms.
 
 ## Maritime Edge-Proxy Honeynet (Implementation Paper)
 
-**Area:** Maritime cybersecurity, honeynets
-**Status:** Final edits; adding results from the second data-collection window
+**Area:** Maritime cybersecurity, honeynets  
+**Status:** Final edits; adding results from the second data-collection window  
 **Type:** Co-authored
 
 Ships increasingly depend on networked operational technology and satellite links, but there is little real-world data on who targets these systems and how. This paper describes the design and deployment of an internet-facing honeynet that sits behind an edge proxy and emulates maritime systems. It covers the architecture, how the deception was made believable, and what was observed across two data-collection windows.
 
 ## Behavioral Science Paper
 
-**Area:** Behavioral science applied to cyber deception
+**Area:** Behavioral science applied to cyber deception  
 **Status:** Literature review complete; drafting
 
 This paper brings research on human judgment and behavior into cybersecurity. Psychology shows that people can form surprisingly accurate impressions from brief slices of behavior, yet are poor at spotting deception directly. Security tools face a similar gap: they can flag behavior that is unusual, but unusual behavior does not explain why it happened. The paper looks at how an AI defense can read an attacker's decisions and adapt its own behavior in response, and it lays groundwork for the BADP thesis.
 
 ## AI-Generated SQL Injection Dataset
 
-**Area:** Machine learning, web security
+**Area:** Machine learning, web security  
 **Status:** Draft
 
 Public SQL injection datasets are dated and repetitive, which limits how well detection models generalize. This project uses a locally run language model in a closed loop: generate payloads, test them against a monitored target, analyze what the SIEM catches, refine, and repeat. A novelty filter keeps only payloads that are new, producing a dataset of varied attacks for training and testing detection systems.
 
 ## Dynamic SIEM Validation with Adversarial AI
 
-**Area:** Security operations, adversarial AI
+**Area:** Security operations, adversarial AI  
 **Status:** Draft
 
 Organizations often assume their SIEM detection rules work without regularly testing them against how attacks actually evolve. This paper looks at closing that validation gap by using adversarial AI to generate attack variations continuously and measure which ones the SIEM detects and which slip through.
@@ -87,14 +87,14 @@ Organizations often assume their SIEM detection rules work without regularly tes
 
 ## Revisiting Reconstructing JDFEGs
 
-**Area:** Digital forensics, LLMs
+**Area:** Digital forensics, LLMs  
 **Status:** Course paper (Fall 2025)
 
 Revisits earlier work on reconstructing JDFEGs and tests how well language models perform the task with 0, 1 and 3 examples (zero-, one- and few-shot prompting), comparing results by F1 score.
 
 ## Nearest Neighbor Attack
 
-**Type:** Collaboration
+**Type:** Collaboration  
 **Status:** *Summary to be added.*
 
 ---
