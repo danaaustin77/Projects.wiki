@@ -25,8 +25,8 @@ The papers and books I am currently working on. Research details are kept at a h
 
 | Book | Title | Status |
 |---|---|---|
-| 1 | Shadow Forged | Draft |
-| 2 | Gilded Stray | Seeking a publisher |
+| 1 | Shadow Forged | Seeking a publisher |
+| 2 | Gilded Stray | Draft |
 | 3 | Detective Kaelen "Kae" Rourke | In progress |
 
 ## The Chalice of Xocariel
